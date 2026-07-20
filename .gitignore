@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment files (never commit API keys)
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
